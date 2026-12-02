@@ -1,13 +1,9 @@
 {
-  "andalucia": 1.679,
-  "nacional": 1.659,
-  "delta_mes_ct": -0.1,
-  "actualizado": "2026-11-29",
+  "andalucia": 1.667,
+  "nacional": 1.647,
+  "delta_mes_ct": -0.9,
+  "actualizado": "2026-12-01",
   "serie": [
-    [
-      "Dic 24",
-      1.085
-    ],
     [
       "Ene 25",
       1.091
@@ -98,14 +94,18 @@
     ],
     [
       "Nov 26",
-      1.679
+      1.676
+    ],
+    [
+      "Dic 26",
+      1.667
     ]
   ],
   "granada": {
-    "precio": 1.65,
-    "min": 1.51,
-    "max": 1.732
+    "precio": 1.64,
+    "min": 1.504,
+    "max": 1.729
   },
-  "generado": "2026-11-30T17:38:18+00:00",
+  "generado": "2026-12-02T00:36:38+00:00",
   "fuente": "https://calienteybarato.com/precio-gasoil-calefaccion/provincia/granada/"
 }
